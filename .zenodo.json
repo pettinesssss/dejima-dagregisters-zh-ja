@@ -1,0 +1,13 @@
+{
+  "title": "Dagregisters of the Dutch Factory in Japan (1633–1860): AI-assisted draft translations into Traditional Chinese and Japanese",
+  "upload_type": "dataset",
+  "description": "<p>Machine-assisted literal draft translations into Traditional Chinese and Japanese of the daily registers (dagregisters) of the heads of the Dutch East India Company factory at Hirado and Deshima, Japan (Nationaal Archief, The Hague, archive 1.04.21 <i>Nederlandse Factorij in Japan</i>). Coverage 1633–1860, 204 inventory numbers, 61,855 entries. Includes monthly Markdown files in both languages with links to the original scans, a per-entry JSONL dataset (raw HTR text, AI-corrected Dutch, translations, QA flags), a Dutch–Chinese–Japanese glossary of names and terms, and the full processing pipeline.</p><p><b>These are unreviewed AI drafts.</b> HTR: Loghi with the GLOBALISE model; correction and translation: Gemini 3.8 Flash and GPT Terra; review: GPT Sol. 13,469 entries are flagged for human review. See README for known gaps.</p><p>荷蘭商館長日記全 204 卷的 AI 輔助直譯初稿（正體中文、日文），未經人工校訂。オランダ商館長日記全 204 冊の AI 直訳初稿（繁体字中国語・日本語）、未校訂。</p>",
+  "creators": [{"name": "pettinesssss"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "zho",
+  "keywords": ["Dejima", "Hirado", "VOC", "Dutch East India Company", "dagregisters", "Japan", "Edo period", "machine translation", "HTR", "出島", "荷蘭商館長日記", "オランダ商館長日記"],
+  "related_identifiers": [
+    {"identifier": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.21", "relation": "isDerivedFrom", "resource_type": "other"}
+  ]
+}

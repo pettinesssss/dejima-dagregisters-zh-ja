@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and the source archive (Nationaal Archief, Den Haag, Nederlandse Factorij in Japan, 1.04.21)."
+type: dataset
+title: "Dagregisters of the Dutch Factory in Japan (1633–1860): AI-assisted draft translations into Traditional Chinese and Japanese"
+authors:
+  - name: pettinesssss
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/pettinesssss/dejima-dagregisters-zh-ja"
+keywords:
+  - Dejima
+  - VOC
+  - dagregisters
+  - machine translation
