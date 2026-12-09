@@ -13,7 +13,7 @@ Machine-assisted draft translations into Traditional Chinese and Japanese of the
 | Path | Content |
 | :--- | :--- |
 | `zh_hant_full/YYYY/YYYY-MM.md` | Traditional Chinese translation, one file per month |
-| `jp_gap/YYYY/YYYY-MM.md` | Japanese translation, with Japanese calendar dates |
+| `jp_gap/YYYY/YYYY-MM.md` | Japanese translation, one file per month |
 | `data/entries.jsonl.gz` | One record per entry: inventory number, scans, date, raw HTR text, AI-corrected Dutch, Chinese, Japanese, QA status and flags |
 | `glossary/glossary_trilingual.tsv` | Dutch spellings (with variants) → Chinese → Japanese glossary of names and terms (~1,800 rows) |
 | `pipeline/` | All code and prompts used to produce the edition |
