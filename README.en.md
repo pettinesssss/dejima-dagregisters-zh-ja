@@ -1,5 +1,7 @@
 # Dagregisters of the Dutch Factory in Japan — AI draft translations (Traditional Chinese / Japanese)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990092.svg)](https://doi.org/10.5281/zenodo.24990092)
+
 [正體中文](README.md) ｜ [日本語](README.ja.md)
 
 Machine-assisted draft translations into Traditional Chinese and Japanese of the daily registers (dagregisters) kept by the heads of the Dutch East India Company factory at Hirado and Deshima, Japan — Nationaal Archief, The Hague, archive 1.04.21 *Nederlandse Factorij in Japan*. Coverage: 1633–1860, 204 inventory numbers, 61,855 entries.
@@ -15,6 +17,8 @@ Machine-assisted draft translations into Traditional Chinese and Japanese of the
 | `data/entries.jsonl.gz` | One record per entry: inventory number, scans, date, raw HTR text, AI-corrected Dutch, Chinese, Japanese, QA status and flags |
 | `glossary/glossary_trilingual.tsv` | Dutch spellings (with variants) → Chinese → Japanese glossary of names and terms (~1,800 rows) |
 | `pipeline/` | All code and prompts used to produce the edition |
+
+**PDF**: one Chinese and one Japanese volume, in date order with bookmarks, are attached to the [release](https://github.com/pettinesssss/dejima-dagregisters-zh-ja/releases/latest) (translations only, no Dutch text).
 
 ## Method
 
@@ -43,6 +47,8 @@ Corrections are welcome as issues or pull requests.
 
 ## Citation
 
-Please cite this dataset (DOI on its Zenodo page) and the source:
+Please cite this dataset and the source. Dataset: pettinesssss (2026). *Dagregisters of the Dutch Factory in Japan (1633–1860): AI-assisted draft translations into Traditional Chinese and Japanese*. Zenodo. https://doi.org/10.5281/zenodo.24990092 (all versions; v1.0.0 is 10.5281/zenodo.24990093)
+
+Source:
 
 > Nationaal Archief, Den Haag, Nederlandse Factorij in Japan, nummer toegang 1.04.21, inventarisnummer …
